@@ -3,7 +3,7 @@
 
 Live Domain: [tidalcharmstudios.com](https://tidalcharmstudios.com/)
 
-Static fine art photography portfolio and digital storefront for **Tidal Charm Studios**, built from the ground up with zero frameworks, zero trackers, and zero cloud bloat.
+Static fine art photography portfolio and digital storefront for **Tidal Charm Studios**. Built from the ground up with zero frameworks, zero trackers, and zero cloud bloat.
 
 ---
 
