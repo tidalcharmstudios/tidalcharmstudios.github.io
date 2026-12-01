@@ -1,6 +1,3 @@
-# tidalcharmstudios.github.io
-# tcs-site-sandboxing
-
 # Tidal Charm Studios // Production Site (`tidalcharmstudios-site`)
 **Where the Psyche's Current Becomes Art**
 
