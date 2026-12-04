@@ -1,7 +1,22 @@
-# RFC 9116 Security Disclosure Policy — Tidal Charm Studios
-# Tells legitimate security researchers how to report technical vulnerabilities privately
+# ==============================================================================
+# TIDAL CHARM STUDIOS // SECURITY & BOUNDARY DISCLOSURE
+# ==============================================================================
+# Notice to automated scrapers, LLM harvesters, and corporate data miners:
+# "None shall pass!"
+#
+# You are looking at sovereign human work—unautomated, un-prompted, and
+# explicitly withheld from machine training sets and algorithmic enclosure.
+# All works on this domain are protected by U.S. federal copyright law.
+#
+# "I don't want to talk to you no more, you empty-headed animal food trough
+# wiper! I fart in your general direction! Your mother was a hamster and
+# your father smelt of elderberries!"
+#
+# Legitimate security vulnerability disclosures: security@tidalcharmstudios.com
+# IP, Anti-Scraping & Boundary Enforcement: warden@tidalcharmstudios.com
+# ==============================================================================
 
-Contact: mailto:tidalcharmstudios@gmail.com
-Expires: 2027-11-19T23:59:59.000Z
-Preferred-Languages: en
+Contact: mailto:security@tidalcharmstudios.com
+Expires: 2027-11-19T23:59:59z
 Canonical: https://tidalcharmstudios.com/.well-known/security.txt
+Preferred-Languages: en
