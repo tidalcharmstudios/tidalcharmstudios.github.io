@@ -8,7 +8,7 @@ Only the active production branch (`main`) and current live release of this repo
 
 Do not open a public issue for security, privacy, or unauthorized asset/data exposure concerns.
 
-Send a report directly to `tidalcharmstudios@gmail.com` with:
+Send a report directly to `security@tidalcharmstudios.com` with:
 - A clear description of the issue and affected path or file
 - Steps to reproduce or verify the behavior
 - Any relevant headers, logs, or screenshots (excluding sensitive personal data)
