@@ -81,7 +81,7 @@ body {
   background-color: var(--bg-void);
   color: var(--text-primary);
   font-family: 'Montserrat', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.75;
   min-height: 100vh;
 }
@@ -91,7 +91,7 @@ h2,
 h3 {
   font-family: 'Cinzel', serif;
   color: var(--accent-cyan);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.06em;
   line-height: 1.3;
 }
