@@ -23,6 +23,55 @@
   box-sizing: border-box;
 }
 
+/* Self-Hosted Typography (Zero External CDN Requests) */
+@font-face {
+  font-family: 'Cinzel';
+  src: url('/fonts/cinzel-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cinzel';
+  src: url('/fonts/cinzel-semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/fonts/playfair-display-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/fonts/playfair-display-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/fonts/montserrat-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/fonts/montserrat-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* 3. Base Document & Full-Height Viewport Layout */
 html {
   background-color: var(--bg-void);
@@ -39,7 +88,7 @@ body {
   background-color: var(--bg-void);
   color: var(--ice-mist);
   font-family: 'Montserrat', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.9;
   letter-spacing: 0.13em;
 }
@@ -125,7 +174,7 @@ hr.horizon-rule {
 .editorial-column > p {
   margin: 0 0 2.25rem;
   font-family: 'Montserrat', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 0.95rem;
   line-height: 1.9;
   letter-spacing: 0.13em;
@@ -140,7 +189,7 @@ hr.horizon-rule {
 .inquiry-label {
   margin: 0 0 0.35rem;
   font-family: 'Montserrat', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 0.9rem;
   letter-spacing: 0.15em;
   color: var(--slate-mid);
@@ -149,7 +198,7 @@ hr.horizon-rule {
 .inquiry-address {
   margin: 0;
   font-family: 'Montserrat', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 1rem;
   letter-spacing: 0.16em;
   color: var(--slate-mid);
@@ -168,7 +217,7 @@ hr.horizon-rule {
   padding: 3rem 1.5rem 2.75rem;
   text-align: center;
   font-family: 'Montserrat', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 0.75rem;
   line-height: 1.85;
   letter-spacing: 0.14em;
